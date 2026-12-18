@@ -1,7 +1,8 @@
 import './ApresentacaoArena.css'
+import { Link } from 'react-router-dom'
 import destaqueVolei from '../assets/destaque_volei.jpg'
 
-const ApresentacaoArena = ({ abrirCadastro }) => {
+const ApresentacaoArena = () => {
   return (
     <section className="apresentacao-arena">
       <div className="apresentacao-conteudo">
@@ -11,9 +12,9 @@ const ApresentacaoArena = ({ abrirCadastro }) => {
           Venha jogar, se movimentar e aproveitar bons momentos na areia.
           Encontre seu esporte favorito e reúna a galera para a próxima partida.
         </p>
-        <button className="primary-button apresentacao-botao" onClick={abrirCadastro}>
+        <Link className="primary-button apresentacao-botao" to="/cadastro">
           Cadastre-se agora <span>→</span>
-        </button>
+        </Link>
       </div>
       <div className="apresentacao-imagem" style={{ backgroundImage: `url(${destaqueVolei})` }} />
     </section>

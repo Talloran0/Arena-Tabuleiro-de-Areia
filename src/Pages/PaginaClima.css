@@ -1,0 +1,163 @@
+.clima-pagina {
+  min-height: 70vh;
+  padding: 55px 7% 45px;
+  background: #f4f6f8;
+}
+
+.clima-cabecalho {
+  max-width: 760px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.clima-cabecalho .tag {
+  margin-bottom: 10px;
+}
+
+.clima-cabecalho h1 {
+  margin: 0 0 12px;
+  color: #1d286f;
+  font-size: 34px;
+}
+
+.clima-cabecalho > p:not(.tag) {
+  margin: 0 auto 12px;
+  color: #46517d;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.clima-local {
+  color: #258331;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.clima-conteudo {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.clima-dados {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.clima-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 180px;
+  padding: 25px;
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 3px 12px rgba(29, 40, 111, 0.08);
+}
+
+.clima-card-titulo {
+  color: #4655a0;
+  font-size: 15px;
+}
+
+.clima-card strong {
+  color: #1d286f;
+  font-size: 36px;
+}
+
+.clima-card-descricao {
+  color: #68729a;
+  font-size: 13px;
+}
+
+.clima-recomendacao {
+  margin-top: 20px;
+  padding: 22px 25px;
+  border-radius: 10px;
+  background: white;
+  border-left: 5px solid #258331;
+}
+
+.clima-recomendacao h2 {
+  margin: 0 0 8px;
+  color: #1d286f;
+  font-size: 19px;
+}
+
+.clima-recomendacao p {
+  margin: 0;
+  color: #46517d;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.clima-recomendacao.atencao {
+  border-left-color: #d69b22;
+}
+
+.clima-recomendacao.alerta {
+  border-left-color: #c94444;
+}
+
+.clima-observacao {
+  max-width: 800px;
+  margin: 30px auto 0;
+}
+
+.clima-status {
+  max-width: 700px;
+  margin: 25px auto;
+  padding: 18px;
+  border-radius: 8px;
+  background: white;
+  color: #46517d;
+  text-align: center;
+}
+
+.clima-erro {
+  border: 1px solid #e4aaaa;
+  background: #fff0f0;
+  color: #9e2525;
+}
+
+.pagina-nao-encontrada {
+  min-height: 65vh;
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.pagina-nao-encontrada h1 {
+  color: #1d286f;
+}
+
+.pagina-nao-encontrada p {
+  margin-bottom: 25px;
+  color: #46517d;
+}
+
+.pagina-nao-encontrada .primary-button {
+  display: inline-flex;
+  text-decoration: none;
+}
+
+@media (max-width: 650px) {
+  .clima-pagina {
+    padding: 40px 5% 35px;
+  }
+
+  .clima-cabecalho h1 {
+    font-size: 29px;
+  }
+
+  .clima-dados {
+    grid-template-columns: 1fr;
+  }
+
+  .clima-card {
+    min-height: 150px;
+  }
+
+  .clima-card strong {
+    font-size: 32px;
+  }
+}

@@ -43,3 +43,25 @@
   background-position: center;
   background-size: cover;
 }
+
+
+.apresentacao-botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  text-decoration: none;
+}
+
+@media (max-width: 750px) {
+  .apresentacao-arena {
+    grid-template-columns: 1fr;
+  }
+
+  .apresentacao-conteudo {
+    padding: 40px 7%;
+  }
+
+  .apresentacao-imagem {
+    min-height: 220px;
+  }
+}

@@ -55,3 +55,40 @@
   margin: 5px 0;
   font-size: 12px;
 }
+
+
+@media (max-width: 900px) {
+  .sobre-section {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .sobre-intro {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 550px) {
+  .sobre-section {
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    padding: 28px 6%;
+  }
+
+  .sobre-intro {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .sun-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .estrutura-item {
+    min-height: 95px;
+  }
+
+  .estrutura-item:last-child {
+    grid-column: 1 / -1;
+  }
+}

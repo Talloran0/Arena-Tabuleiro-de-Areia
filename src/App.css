@@ -67,3 +67,13 @@
   color: #4655a0;
   font-size: 14px;
 }
+
+@media (max-width: 750px) {
+  .apresentacao-arena h1, .cadastro-info h1 {
+    font-size: 32px;
+  }
+
+  .brand strong {
+    font-size: 11px;
+  }
+}

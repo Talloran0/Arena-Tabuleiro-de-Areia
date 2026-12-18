@@ -67,3 +67,28 @@
   font-size: 14px;
   line-height: 1.5;
 }
+
+
+@media (max-width: 750px) {
+  .modalidade-card {
+    grid-template-columns: 150px 45px 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .modalidade-card {
+    grid-template-columns: 1fr;
+  }
+
+  .modalidade-card > img {
+    height: 180px;
+  }
+
+  .modalidade-icon {
+    display: none;
+  }
+
+  .modalidade-text {
+    padding: 15px;
+  }
+}

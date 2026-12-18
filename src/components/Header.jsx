@@ -1,28 +1,33 @@
 import './Header.css'
+import { Link, useLocation } from 'react-router-dom'
 import logoBola from '../assets/logo_bola.png'
 
-const Header = ({ pagina, setPagina, abrirCadastro, voltarInicio }) => {
+const Header = () => {
+  const location = useLocation()
+
+  const inicioAtivo = location.pathname === '/' && !location.hash
+  const modalidadesAtivo = location.pathname === '/' && location.hash === '#modalidades'
+  const sobreAtivo = location.pathname === '/' && location.hash === '#sobre'
+  const climaAtivo = location.pathname === '/clima'
+
   return (
     <header className="site-header">
-      <button className="brand" onClick={voltarInicio} aria-label="Voltar para o início">
+      <Link className="brand" to="/" aria-label="Voltar para o início">
         <img className="brand-mark" src={logoBola} alt="" />
         <span className="brand-copy">
           <strong>ARENA TABULEIRO DE AREIA</strong>
           <small>ESPORTES DE AREIA</small>
         </span>
-      </button>
+      </Link>
 
-      {pagina === 'inicio' ? (
-        <nav className="main-nav">
-          <button className="nav-link active" onClick={voltarInicio}>Início</button>
-          <a className="nav-link" href="#modalidades">Modalidades</a>
-          <a className="nav-link" href="#sobre">Sobre</a>
-        </nav>
-      ) : (
-        <button className="nav-link active" onClick={() => setPagina('cadastro')}>Cadastro</button>
-      )}
+      <nav className="main-nav">
+        <Link className={`nav-link ${inicioAtivo ? 'active' : ''}`} to="/">Início</Link>
+        <Link className={`nav-link ${modalidadesAtivo ? 'active' : ''}`} to="/#modalidades">Modalidades</Link>
+        <Link className={`nav-link ${sobreAtivo ? 'active' : ''}`} to="/#sobre">Sobre</Link>
+        <Link className={`nav-link ${climaAtivo ? 'active' : ''}`} to="/clima">Clima</Link>
+      </nav>
 
-      <button className="header-button" onClick={abrirCadastro}>Cadastre-se</button>
+      <Link className="header-button" to="/cadastro">Cadastre-se</Link>
     </header>
   )
 }

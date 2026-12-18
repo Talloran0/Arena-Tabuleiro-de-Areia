@@ -98,3 +98,26 @@
   background: #effaf0;
   color: #206d2b;
 }
+
+
+@media (max-width: 520px) {
+  .form-card {
+    padding: 18px;
+  }
+
+  .form-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .esporte-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

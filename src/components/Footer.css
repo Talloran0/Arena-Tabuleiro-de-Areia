@@ -49,3 +49,22 @@
   height: 20px;
   object-fit: contain;
 }
+
+
+@media (max-width: 850px) {
+  .site-footer {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    padding: 20px 5%;
+  }
+}
+
+@media (max-width: 520px) {
+  .site-footer {
+    gap: 15px 25px;
+  }
+
+  .footer-brand {
+    width: 100%;
+  }
+}
